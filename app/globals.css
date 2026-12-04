@@ -2529,3 +2529,122 @@ a {
 .lb-mas[open] > summary { text-decoration: none; }
 .lb-mas-cuerpo { padding-bottom: 1rem; }
 .lb-mas-cuerpo > .lb-h:first-child { margin-top: 0.5rem; }
+
+/* Oferta de diciembre en la portada */
+.oferta-libro {
+  position: absolute;
+  top: 4%;
+  right: -2%;
+  z-index: 2;
+  width: 300px;
+  display: grid;
+  gap: 0.6rem;
+  padding: 1rem 1.1rem 1.1rem;
+  background: #fff;
+  color: var(--negro);
+  border: 3px solid #e2231a;
+  border-radius: 18px;
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.18);
+  text-decoration: none;
+  transform: rotate(2deg);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.oferta-libro:hover,
+.oferta-libro:focus-visible {
+  transform: rotate(0deg) scale(1.03);
+  box-shadow: 0 22px 48px rgba(0, 0, 0, 0.24);
+}
+.oferta-etiqueta {
+  justify-self: start;
+  background: #e2231a;
+  color: #fff;
+  font-family: 'Anton', sans-serif;
+  font-size: 0.95rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  padding: 0.25rem 0.65rem;
+  border-radius: 6px;
+}
+.oferta-cuerpo {
+  display: grid;
+  grid-template-columns: 92px 1fr;
+  gap: 0.9rem;
+  align-items: center;
+}
+.portada-foto .oferta-libro img.oferta-portada {
+  width: 92px;
+  max-width: none;
+  height: auto;
+  margin: 0;
+  border-radius: 4px;
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.28);
+  transform: rotate(-4deg);
+}
+.oferta-texto {
+  display: grid;
+  gap: 0.1rem;
+  line-height: 1.1;
+}
+.oferta-titulo {
+  font-size: 0.95rem;
+  font-weight: 600;
+}
+.oferta-libro-nombre {
+  font-family: 'Instrument Serif', serif;
+  font-style: italic;
+  font-size: 1.35rem;
+  color: #e2231a;
+}
+.oferta-antes {
+  font-size: 0.9rem;
+  color: #777;
+  margin-top: 0.3rem;
+}
+.oferta-precio {
+  font-family: 'Anton', sans-serif;
+  font-weight: 400;
+  font-size: 2.6rem;
+  line-height: 1;
+  letter-spacing: 0.01em;
+}
+.oferta-imperdible {
+  display: block;
+  text-align: center;
+  background: var(--negro);
+  color: #fff;
+  font-weight: 700;
+  font-size: 0.95rem;
+  padding: 0.6rem 0.8rem;
+  border-radius: 999px;
+  animation: oferta-pulso 2.4s ease-in-out infinite;
+}
+@keyframes oferta-pulso {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.04); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .oferta-imperdible { animation: none; }
+  .oferta-libro, .oferta-libro:hover { transform: none; }
+}
+@media (max-width: 1100px) {
+  .oferta-libro { right: 0; width: 270px; }
+}
+@media (max-width: 860px) {
+  .oferta-libro {
+    top: auto;
+    bottom: 0.75rem;
+    right: 0.5rem;
+    width: 210px;
+    padding: 0.7rem 0.8rem 0.8rem;
+    gap: 0.45rem;
+    border-width: 2px;
+  }
+  .oferta-cuerpo { grid-template-columns: 64px 1fr; gap: 0.6rem; }
+  .portada-foto .oferta-libro img.oferta-portada { width: 64px; }
+  .oferta-etiqueta { font-size: 0.8rem; }
+  .oferta-titulo { font-size: 0.8rem; }
+  .oferta-libro-nombre { font-size: 1.05rem; }
+  .oferta-antes { font-size: 0.78rem; }
+  .oferta-precio { font-size: 1.9rem; }
+  .oferta-imperdible { font-size: 0.78rem; padding: 0.45rem 0.5rem; }
+}

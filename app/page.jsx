@@ -106,6 +106,25 @@ export default async function Home() {
               </div>
             </div>
             <div className="portada-foto">
+              <a href="#libro" className="oferta-libro" aria-label={`Oferta de diciembre: preventa del libro Franquicia Justa a ${pesos(precios.fisico)}. Ver el libro`}>
+                <span className="oferta-etiqueta">Oferta diciembre</span>
+                <span className="oferta-cuerpo">
+                  <Image
+                    src="/fotos/libro/franquicia-justa-portada.jpg"
+                    alt=""
+                    width={240}
+                    height={360}
+                    className="oferta-portada"
+                  />
+                  <span className="oferta-texto">
+                    <span className="oferta-titulo">Preventa del libro</span>
+                    <span className="oferta-libro-nombre">Franquicia Justa</span>
+                    {precios.fisicoAnterior ? <s className="oferta-antes">{pesos(precios.fisicoAnterior)}</s> : null}
+                    <strong className="oferta-precio">{pesos(precios.fisico)}</strong>
+                  </span>
+                </span>
+                <span className="oferta-imperdible">¡Oferta imperdible! Comprar →</span>
+              </a>
               <Image
                 src="/fotos/recortes/nico-chaqueta-beige.png"
                 alt="Nico Pacheco, mentor de pymes y conferencista"
