@@ -2533,17 +2533,17 @@ a {
 /* Oferta de diciembre en la portada */
 .oferta-libro {
   position: absolute;
-  top: 4%;
-  right: -2%;
+  top: 2%;
+  right: -7%;
   z-index: 2;
-  width: 300px;
+  width: 205px;
   display: grid;
-  gap: 0.6rem;
-  padding: 1rem 1.1rem 1.1rem;
+  gap: 0.4rem;
+  padding: 0.65rem 0.75rem 0.75rem;
   background: #fff;
   color: var(--negro);
-  border: 3px solid #e2231a;
-  border-radius: 18px;
+  border: 2px solid #e2231a;
+  border-radius: 14px;
   box-shadow: 0 18px 40px rgba(0, 0, 0, 0.18);
   text-decoration: none;
   transform: rotate(2deg);
@@ -2559,7 +2559,7 @@ a {
   background: #e2231a;
   color: #fff;
   font-family: 'Anton', sans-serif;
-  font-size: 0.95rem;
+  font-size: 0.75rem;
   letter-spacing: 0.06em;
   text-transform: uppercase;
   padding: 0.25rem 0.65rem;
@@ -2567,12 +2567,12 @@ a {
 }
 .oferta-cuerpo {
   display: grid;
-  grid-template-columns: 92px 1fr;
-  gap: 0.9rem;
+  grid-template-columns: 58px 1fr;
+  gap: 0.6rem;
   align-items: center;
 }
 .portada-foto .oferta-libro img.oferta-portada {
-  width: 92px;
+  width: 58px;
   max-width: none;
   height: auto;
   margin: 0;
@@ -2586,24 +2586,24 @@ a {
   line-height: 1.1;
 }
 .oferta-titulo {
-  font-size: 0.95rem;
+  font-size: 0.75rem;
   font-weight: 600;
 }
 .oferta-libro-nombre {
   font-family: 'Instrument Serif', serif;
   font-style: italic;
-  font-size: 1.35rem;
+  font-size: 1rem;
   color: #e2231a;
 }
 .oferta-antes {
-  font-size: 0.9rem;
+  font-size: 0.72rem;
   color: #777;
-  margin-top: 0.3rem;
+  margin-top: 0.2rem;
 }
 .oferta-precio {
   font-family: 'Anton', sans-serif;
   font-weight: 400;
-  font-size: 2.6rem;
+  font-size: 1.75rem;
   line-height: 1;
   letter-spacing: 0.01em;
 }
@@ -2613,8 +2613,8 @@ a {
   background: var(--negro);
   color: #fff;
   font-weight: 700;
-  font-size: 0.95rem;
-  padding: 0.6rem 0.8rem;
+  font-size: 0.75rem;
+  padding: 0.4rem 0.5rem;
   border-radius: 999px;
   animation: oferta-pulso 2.4s ease-in-out infinite;
 }
@@ -2627,24 +2627,24 @@ a {
   .oferta-libro, .oferta-libro:hover { transform: none; }
 }
 @media (max-width: 1100px) {
-  .oferta-libro { right: 0; width: 270px; }
+  .oferta-libro { right: -3%; }
 }
 @media (max-width: 860px) {
   .oferta-libro {
     top: auto;
-    bottom: 0.75rem;
-    right: 0.5rem;
-    width: 210px;
-    padding: 0.7rem 0.8rem 0.8rem;
-    gap: 0.45rem;
-    border-width: 2px;
+    bottom: 0.6rem;
+    right: auto;
+    left: 0.4rem;
+    width: 170px;
+    padding: 0.5rem 0.6rem 0.6rem;
+    gap: 0.3rem;
   }
-  .oferta-cuerpo { grid-template-columns: 64px 1fr; gap: 0.6rem; }
-  .portada-foto .oferta-libro img.oferta-portada { width: 64px; }
-  .oferta-etiqueta { font-size: 0.8rem; }
-  .oferta-titulo { font-size: 0.8rem; }
-  .oferta-libro-nombre { font-size: 1.05rem; }
-  .oferta-antes { font-size: 0.78rem; }
-  .oferta-precio { font-size: 1.9rem; }
-  .oferta-imperdible { font-size: 0.78rem; padding: 0.45rem 0.5rem; }
+  .oferta-cuerpo { grid-template-columns: 44px 1fr; gap: 0.45rem; }
+  .portada-foto .oferta-libro img.oferta-portada { width: 44px; }
+  .oferta-etiqueta { font-size: 0.66rem; }
+  .oferta-titulo { font-size: 0.68rem; }
+  .oferta-libro-nombre { font-size: 0.85rem; }
+  .oferta-antes { font-size: 0.65rem; }
+  .oferta-precio { font-size: 1.45rem; }
+  .oferta-imperdible { font-size: 0.66rem; padding: 0.35rem 0.4rem; }
 }
