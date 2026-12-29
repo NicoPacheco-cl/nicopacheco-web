@@ -479,22 +479,248 @@ a {
 
 .dg-grilla {
   display: grid;
-  grid-template-columns: 1fr auto;
-  gap: 3rem;
-  align-items: end;
+  grid-template-columns: 1fr 400px;
+  gap: 4rem;
+  align-items: center;
 }
 
 .dg .dg-rotulo {
   color: var(--negro);
 }
 
-@media (max-width: 860px) {
+.dg .titulo {
+  font-size: clamp(2.6rem, 5vw, 4.4rem);
+}
+
+.dg .titulo-suave {
+  white-space: nowrap;
+}
+
+@media (max-width: 960px) {
+  .dg {
+    padding-block: 3.5rem;
+  }
   .dg-grilla {
     grid-template-columns: 1fr;
     gap: 2rem;
   }
-  .dg .btn {
-    justify-self: start;
+}
+
+/* Botón del diagnóstico: una boleta que se imprime y a la que le falta el total */
+.bd {
+  display: block;
+  width: min(100%, 400px);
+  margin-inline: auto;
+  color: var(--negro);
+  text-decoration: none;
+}
+
+.bd > span,
+.bd-papel > span {
+  display: block;
+}
+
+.bd-ranura {
+  position: relative;
+  z-index: 1;
+  height: 16px;
+  border-radius: 8px;
+  background: var(--negro);
+}
+
+.bd-salida {
+  margin-top: -8px;
+  padding-inline: 14px;
+  overflow: hidden;
+}
+
+.bd-papel {
+  display: block;
+  padding: 2rem 1.4rem 1.9rem;
+  background: var(--blanco);
+  /* borde inferior cortado en zigzag */
+  --z: 12px;
+  mask: conic-gradient(from -45deg at bottom, #0000, #000 1deg 89deg, #0000 90deg) 50% / var(--z) 100%;
+}
+
+.bd-cab {
+  padding-bottom: 0.7rem;
+  border-bottom: 2px dashed var(--gris-claro);
+  font-weight: 650;
+}
+
+.bd-papel > .bd-linea,
+.bd-papel > .bd-total,
+.bd-papel > .bd-cta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.bd-linea {
+  padding-top: 0.45rem;
+  color: var(--gris);
+}
+
+.bd-linea b {
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+.bd-venta,
+.bd-venta b {
+  color: var(--negro);
+  font-weight: 700;
+}
+
+.bd-total {
+  margin-top: 0.8rem;
+  padding-block: 0.7rem 0.9rem;
+  border-top: 2px dashed var(--gris-claro);
+  font-family: var(--display);
+  font-size: 1.6rem;
+  line-height: 1;
+  text-transform: uppercase;
+}
+
+.bd-total b {
+  font-weight: 400;
+  font-size: 3.4rem;
+  white-space: nowrap;
+}
+
+.bd-total i {
+  display: inline-block;
+  margin-left: 0.08em;
+  font-style: normal;
+}
+
+.bd-cta {
+  padding: 1.15rem 1.2rem;
+  border-radius: var(--radio);
+  background: var(--negro);
+  color: var(--blanco);
+  font-family: var(--display);
+  font-size: 1.5rem;
+  line-height: 1.1;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  transition: background-color 0.15s ease;
+}
+
+.bd-cta svg {
+  flex: none;
+  transition: transform 0.2s ease;
+}
+
+.bd:hover .bd-cta {
+  background: var(--acento);
+}
+
+.bd:hover .bd-cta svg {
+  transform: translateX(5px);
+}
+
+.bd-nota {
+  margin-top: 0.7rem;
+  font-size: 0.875rem;
+  color: var(--gris);
+  text-align: center;
+}
+
+.bd-espera .bd-papel {
+  transform: translateY(-101%);
+}
+
+.bd-imprime .bd-papel {
+  animation: bd-imprimir 1.5s steps(14, end) both;
+}
+
+.bd-imprime .bd-total i {
+  animation: bd-timbre 0.45s 1.5s cubic-bezier(0.2, 0.8, 0.3, 1) both;
+}
+
+@keyframes bd-imprimir {
+  from {
+    transform: translateY(-101%);
+  }
+  to {
+    transform: none;
+  }
+}
+
+@keyframes bd-timbre {
+  from {
+    opacity: 0;
+    transform: scale(2.4) rotate(-14deg);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+/* Cupón de la portada: lleva al mismo diagnóstico sin tener que bajar */
+.cupon {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: stretch;
+  max-width: 540px;
+  margin-top: 1.5rem;
+  border-radius: var(--radio);
+  background: #a9dcf2;
+  color: var(--negro);
+  text-decoration: none;
+  transition: background-color 0.15s ease;
+}
+
+.cupon:hover {
+  background: #8fcfeb;
+}
+
+.cupon-texto {
+  padding: 0.9rem 1.2rem;
+  font-weight: 650;
+  line-height: 1.25;
+}
+
+.cupon-accion svg {
+  flex: none;
+}
+
+.cupon-texto em {
+  display: block;
+  font-family: var(--cursiva);
+  font-size: 1.6rem;
+  font-weight: 400;
+  line-height: 1.1;
+}
+
+.cupon-accion {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.9rem 1.2rem;
+  border-left: 2px dashed var(--negro);
+  font-family: var(--display);
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+@media (max-width: 520px) {
+  .cupon-accion {
+    max-width: 9.6rem;
+    padding-inline: 1rem;
+    line-height: 1.2;
+    white-space: normal;
+  }
+  .cupon-texto {
+    padding-inline: 1rem;
+  }
+  .cupon-texto em {
+    font-size: 1.4rem;
   }
 }
 

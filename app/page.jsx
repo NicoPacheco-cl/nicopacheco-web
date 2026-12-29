@@ -2,6 +2,7 @@ import Image from 'next/image';
 import ContactForm from './ContactForm';
 import Mosaico from './Mosaico';
 import Garabatos from './Garabatos';
+import BoletaDiagnostico from './BoletaDiagnostico';
 import LibroCompra from './LibroCompra';
 import { obtenerProductos, itemsMosaico, pesos } from '../lib/productos';
 import {
@@ -104,6 +105,15 @@ export default async function Home() {
                   Llévame a tu evento
                 </a>
               </div>
+              <a href="/diagnostico" className="cupon">
+                <span className="cupon-texto">
+                  De cada $100 que vendes, <em>¿cuántos te quedan?</em>
+                </span>
+                <span className="cupon-accion">
+                  Diagnóstico gratis{' '}
+                  <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" strokeWidth="3" aria-hidden="true"><path d="M3 12h17M13 5l7 7-7 7" /></svg>
+                </span>
+              </a>
             </div>
             <div className="portada-foto">
               <Image
@@ -149,9 +159,7 @@ export default async function Home() {
               <p className="rotulo dg-rotulo">Diagnóstico financiero gratis</p>
               <Titulo id="titulo-dg" fuerte="SABER LOS NÚMEROS DE TU NEGOCIO NO ES IMPORTANTE," suave="es imprescindible." />
             </div>
-            <a href="/diagnostico" className="btn btn-negro">
-              Realiza este diagnóstico gratis
-            </a>
+            <BoletaDiagnostico />
           </div>
         </section>
 
