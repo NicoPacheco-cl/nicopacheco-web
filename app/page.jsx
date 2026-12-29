@@ -166,12 +166,11 @@ export default async function Home() {
         {/* HERRAMIENTA GRATUITA */}
         <section id="planilla-gratis" className="test" aria-labelledby="titulo-test">
           <div className="contenedor test-grilla">
-            <Titulo id="titulo-test" fuerte="¿SABES CUÁNTA PLATA" suave="te queda a fin de mes?" />
+            <Titulo id="titulo-test" fuerte="¿SABES CÓMO ESTÁ LA SALUD" suave="de tus finanzas personales?" />
             <div>
               <p>
-                La mayoría de las pymes vende bien y aun así no sabe dónde se le va el margen.
-                Descarga gratis la planilla de flujo de caja que uso para partir cada diagnóstico y
-                mira tus números con claridad en una tarde.
+                Puedes tener el negocio al día y tus cuentas personales hechas un desorden. Descarga
+                gratis esta planilla y lleva el orden de tu negocio también a tu bolsillo.
               </p>
               <a href={contacto('planilla-gratis')} className="btn btn-negro">
                 Quiero la planilla gratis
