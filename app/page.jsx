@@ -170,10 +170,15 @@ export default async function Home() {
             <div>
               <p>
                 Puedes tener el negocio al día y tus cuentas personales hechas un desorden. Descarga
-                gratis esta planilla y lleva el orden de tu negocio también a tu bolsillo.
+                gratis la planilla <strong>Flujo de caja familiar</strong> y lleva el orden de tu
+                negocio también a tu bolsillo.
               </p>
-              <a href={contacto('planilla-gratis')} className="btn btn-negro">
-                Quiero la planilla gratis
+              <a
+                href="/planillas/flujo-de-caja-familiar.xlsx"
+                download="Flujo de caja familiar - nicopacheco.cl.xlsx"
+                className="btn btn-negro"
+              >
+                Descargar planilla gratis
               </a>
             </div>
           </div>
