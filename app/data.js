@@ -363,7 +363,7 @@ export const intereses = [
   { value: 'llave-comprador', label: 'Derechos de llave: quiero comprar' },
   { value: 'franquicias', label: 'Franquicias 360°: quiero comprar una franquicia' },
   { value: 'planilla', label: 'Planillas financieras' },
-  { value: 'planilla-gratis', label: 'Planilla de finanzas personales gratis' },
+  { value: 'planilla-gratis', label: 'Planilla gratis: Flujo de caja familiar' },
   { value: 'libro', label: 'Libro Franquicia Justa' },
   { value: 'conferencia', label: 'Conferencia para mi empresa o evento' },
   { value: 'seminario', label: 'Entradas a seminarios' },
