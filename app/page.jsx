@@ -3,6 +3,7 @@ import ContactForm from './ContactForm';
 import Mosaico from './Mosaico';
 import Garabatos from './Garabatos';
 import BoletaDiagnostico from './BoletaDiagnostico';
+import PlanillaGratis from './PlanillaGratis';
 import LibroCompra from './LibroCompra';
 import { obtenerProductos, itemsMosaico, pesos } from '../lib/productos';
 import {
@@ -173,13 +174,7 @@ export default async function Home() {
                 gratis la planilla <strong>Flujo de caja familiar</strong> y lleva el orden de tu
                 negocio también a tu bolsillo.
               </p>
-              <a
-                href="/planillas/flujo-de-caja-familiar.xlsx"
-                download="Flujo de caja familiar - nicopacheco.cl.xlsx"
-                className="btn btn-negro"
-              >
-                Descargar planilla gratis
-              </a>
+              <PlanillaGratis />
             </div>
           </div>
         </section>

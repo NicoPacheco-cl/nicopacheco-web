@@ -3,6 +3,7 @@
 import { useCallback, useEffect, useMemo, useState } from 'react';
 import { createClient } from '@supabase/supabase-js';
 import Certificados from './Certificados';
+import Contactos from './Contactos';
 import './admin.css';
 
 const ADMIN = 'nikolaspacheco@gmail.com';
@@ -818,6 +819,7 @@ const PESTANAS = [
   ['resumen', 'Resumen'],
   ['pedidos', 'Pedidos'],
   ['clientes', 'Clientes'],
+  ['contactos', 'Contactos'],
   ['programas', 'Programas y precios'],
   ['codigos', 'Códigos de descuento'],
   ['certificados', 'Certificados'],
@@ -914,6 +916,8 @@ function Panel({ sesion }) {
           <Pedidos pedidos={datos.pedidos} onCambio={cargar} />
         ) : pestana === 'clientes' ? (
           <Clientes pedidos={datos.pedidos} />
+        ) : pestana === 'contactos' ? (
+          <Contactos token={sesion.access_token} />
         ) : pestana === 'programas' ? (
           <Programas productos={datos.productos} onCambio={cargar} />
         ) : pestana === 'certificados' ? (
